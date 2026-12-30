@@ -5,14 +5,14 @@ import { getFirestore } from "firebase/firestore";
 // https://firebase.google.com/docs/web/setup#available-libraries
 
 // Your web app's Firebase configuration
-const firebaseConfig = {
-  apiKey: "AIzaSyAV2-SC-kCa7YiHLV1z7bvkp9P3TGjeDQg",
-  authDomain: "vite-contact-b2f2e.firebaseapp.com",
-  projectId: "vite-contact-b2f2e",
-  storageBucket: "vite-contact-b2f2e.firebasestorage.app",
-  messagingSenderId: "855457887608",
-  appId: "1:855457887608:web:0d3a7006f403c66482048d",
-};
+// const firebaseConfig = {
+//   apiKey: "AIzaSyAV2-SC-kCa7YiHLV1z7bvkp9P3TGjeDQg",
+//   authDomain: "vite-contact-b2f2e.firebaseapp.com",
+//   projectId: "vite-contact-b2f2e",
+//   storageBucket: "vite-contact-b2f2e.firebasestorage.app",
+//   messagingSenderId: "855457887608",
+//   appId: "1:855457887608:web:0d3a7006f403c66482048d",
+// };
 
 // Initialize Firebase
 export const app = initializeApp(firebaseConfig);
